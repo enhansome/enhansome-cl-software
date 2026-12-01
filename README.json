@@ -17,7 +17,7 @@
                 "id": 148596909,
                 "language": "Common Lisp",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-29T07:49:48Z",
+                "last_commit": "2026-11-30T05:44:35Z",
                 "open_issues": 7,
                 "owner": "openmusic-project",
                 "repo": "openmusic",
@@ -285,7 +285,7 @@
                 "id": 84357579,
                 "language": "Common Lisp",
                 "license": "MIT",
-                "last_commit": "2026-11-30T04:02:26Z",
+                "last_commit": "2026-12-01T11:24:19Z",
                 "open_issues": 3,
                 "owner": "ryukinix",
                 "repo": "lisp-chat",
@@ -511,7 +511,7 @@
                     "open_issues": 37,
                     "owner": "dimitri",
                     "repo": "pgloader",
-                    "stars": 6564,
+                    "stars": 6566,
                     "topics": [
                       "clozure-cl",
                       "common-lisp",
@@ -679,7 +679,7 @@
                     "open_issues": 291,
                     "owner": "slime",
                     "repo": "slime",
-                    "stars": 2100,
+                    "stars": 2099,
                     "topics": [
                       "common-lisp",
                       "emacs"
@@ -703,7 +703,7 @@
                     "open_issues": 191,
                     "owner": "joaotavora",
                     "repo": "sly",
-                    "stars": 1450,
+                    "stars": 1451,
                     "topics": [
                       "common-lisp",
                       "emacs",
@@ -908,7 +908,7 @@
                 "open_issues": 13,
                 "owner": "froggey",
                 "repo": "Mezzano",
-                "stars": 3920,
+                "stars": 3919,
                 "topics": []
               },
               "first_seen": "2026-08-28T07:00:34.837Z"
@@ -962,7 +962,7 @@
                     "open_issues": 5,
                     "owner": "Shirakumo",
                     "repo": "trial",
-                    "stars": 1134,
+                    "stars": 1133,
                     "topics": [
                       "common-lisp",
                       "game-development",
@@ -1567,10 +1567,10 @@
                     "language": "Common Lisp",
                     "license": null,
                     "last_commit": "2026-11-28T01:37:26Z",
-                    "open_issues": 95,
+                    "open_issues": 93,
                     "owner": "atlas-engineer",
                     "repo": "nyxt",
-                    "stars": 11082,
+                    "stars": 11085,
                     "topics": [
                       "browser",
                       "common-lisp",
@@ -1627,7 +1627,7 @@
                     "id": 84357579,
                     "language": "Common Lisp",
                     "license": "MIT",
-                    "last_commit": "2026-11-30T04:02:26Z",
+                    "last_commit": "2026-12-01T11:24:19Z",
                     "open_issues": 3,
                     "owner": "ryukinix",
                     "repo": "lisp-chat",
@@ -1731,7 +1731,7 @@
                 "open_issues": 13,
                 "owner": "froggey",
                 "repo": "Mezzano",
-                "stars": 3920,
+                "stars": 3919,
                 "topics": []
               },
               "first_seen": "2026-08-28T07:00:34.837Z"
@@ -2066,7 +2066,7 @@
                 "open_issues": 13,
                 "owner": "froggey",
                 "repo": "Mezzano",
-                "stars": 3920,
+                "stars": 3919,
                 "topics": []
               },
               "first_seen": "2026-08-28T07:00:34.837Z"
@@ -2118,8 +2118,8 @@
                 "id": 4216967,
                 "language": "Common Lisp",
                 "license": "GPL-2.0",
-                "last_commit": "2026-11-28T00:08:28Z",
-                "open_issues": 85,
+                "last_commit": "2026-11-30T15:06:04Z",
+                "open_issues": 83,
                 "owner": "stumpwm",
                 "repo": "stumpwm",
                 "stars": 2033,
@@ -2308,7 +2308,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T04:25:13.311Z",
+    "last_updated": "2026-12-01T11:59:56.438Z",
     "original_repository_info": {
       "archived": false,
       "description": "List of awesome application software built with Common Lisp",
@@ -2320,7 +2320,7 @@
       "open_issues": 2,
       "owner": "azzamsa",
       "repo": "awesome-cl-software",
-      "stars": 401,
+      "stars": 400,
       "topics": [
         "awesome-list",
         "common-lisp"
